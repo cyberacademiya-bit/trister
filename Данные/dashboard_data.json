@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 09:05 (Бишкек)",
+  "generated": "2026-11-30 20:48 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,53 +56,53 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100680.72,
+      "total": 100662.68,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 4.315715271,
-          "usd": 1552.06
+          "usd": 1547.01
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2954.55
+          "usd": 2950.26
         },
         {
           "asset": "AMZN",
           "amount": 1.984512554,
-          "usd": 510.34
+          "usd": 512.72
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2956.44
+          "usd": 2950.47
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2946.34
+          "usd": 2940.51
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2921.61
+          "usd": 2918.52
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2793.16
+          "usd": 2801.43
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2917.65
+          "usd": 2909.94
         },
         {
           "asset": "TSLA",
           "amount": 1.316331258,
-          "usd": 534.04
+          "usd": 537.3
         }
       ],
       "status": "ok"
@@ -156,6 +156,11 @@
         {
           "asset": "META",
           "amount": 0.794963,
+          "usd": 500.0
+        },
+        {
+          "asset": "SPY",
+          "amount": 0.682417,
           "usd": 500.0
         }
       ],
@@ -404,14 +409,6 @@
       "status": "filled"
     },
     {
-      "time": "2026-11-13 03:10",
-      "account": "Локальный",
-      "action": "BUY",
-      "asset": "CL=F",
-      "amount": "$500.0",
-      "status": "filled"
-    },
-    {
       "time": "2026-11-14 02:14",
       "account": "Локальный",
       "action": "BUY",
@@ -520,6 +517,14 @@
       "account": "Локальный",
       "action": "BUY",
       "asset": "META",
+      "amount": "$500.0",
+      "status": "filled"
+    },
+    {
+      "time": "2026-11-30 20:48",
+      "account": "Локальный",
+      "action": "BUY",
+      "asset": "SPY",
       "amount": "$500.0",
       "status": "filled"
     },
@@ -990,5 +995,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 124267.21
+  "total_value": 124249.17
 }
