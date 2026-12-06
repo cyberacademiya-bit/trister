@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 15:46 (Бишкек)",
+  "generated": "2026-12-07 00:27 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -163,6 +163,14 @@
     }
   ],
   "transactions": [
+    {
+      "time": "2026-12-06 18:27",
+      "account": "Alpaca",
+      "action": "SELL",
+      "asset": "TSLA",
+      "amount": "$1.316331258",
+      "status": "accepted"
+    },
     {
       "time": "2026-12-04 19:33",
       "account": "Alpaca",
@@ -393,14 +401,6 @@
       "action": "BUY",
       "asset": "NVDA",
       "amount": "$500",
-      "status": "filled"
-    },
-    {
-      "time": "2026-10-30 16:27",
-      "account": "Alpaca",
-      "action": "SELL",
-      "asset": "NVDA",
-      "amount": "$2.204249878",
       "status": "filled"
     },
     {
@@ -742,8 +742,8 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 65,
-    "pending": 0,
+    "filled": 64,
+    "pending": 1,
     "failed": 0
   },
   "battle": {
