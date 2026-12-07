@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 15:20 (Бишкек)",
+  "generated": "2026-12-08 05:30 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,53 +56,48 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100509.18,
+      "total": 100435.66,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 1.445158045,
-          "usd": 499.71
+          "usd": 504.19
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2934.29
+          "usd": 2935.52
         },
         {
           "asset": "AMZN",
           "amount": 1.984512554,
-          "usd": 504.72
+          "usd": 506.67
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2935.78
+          "usd": 2935.58
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2915.1
+          "usd": 2926.04
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2900.26
+          "usd": 2899.42
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2783.77
+          "usd": 2744.27
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2881.41
-        },
-        {
-          "asset": "TSLA",
-          "amount": 1.316331258,
-          "usd": 539.7
+          "usd": 2894.33
         }
       ],
       "status": "ok"
@@ -110,7 +105,7 @@
     {
       "name": "Локальный",
       "kind": "Все рынки (виртуально)",
-      "total": 9383.7,
+      "total": 9315.42,
       "start": 10000.0,
       "positions": [
         {
@@ -154,8 +149,8 @@
           "usd": 500.0
         },
         {
-          "asset": "TSLA",
-          "amount": 1.172773,
+          "asset": "META",
+          "amount": 0.768521,
           "usd": 500.0
         }
       ],
@@ -164,12 +159,20 @@
   ],
   "transactions": [
     {
+      "time": "2026-12-07 23:30",
+      "account": "Alpaca",
+      "action": "BUY",
+      "asset": "TSLA",
+      "amount": "$500",
+      "status": "accepted"
+    },
+    {
       "time": "2026-12-07 09:00",
       "account": "Alpaca",
       "action": "SELL",
       "asset": "TSLA",
       "amount": "$1.316331258",
-      "status": "new"
+      "status": "filled"
     },
     {
       "time": "2026-12-04 19:33",
@@ -396,30 +399,6 @@
       "status": "filled"
     },
     {
-      "time": "2026-11-02 09:01",
-      "account": "Alpaca",
-      "action": "BUY",
-      "asset": "NVDA",
-      "amount": "$500",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-16 23:48",
-      "account": "Локальный",
-      "action": "SELL",
-      "asset": "CL=F",
-      "amount": "$484.15",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-17 07:27",
-      "account": "Локальный",
-      "action": "BUY",
-      "asset": "META",
-      "amount": "$500.0",
-      "status": "filled"
-    },
-    {
       "time": "2026-11-17 16:00",
       "account": "Локальный",
       "action": "SELL",
@@ -521,6 +500,22 @@
       "action": "SELL",
       "asset": "SPY",
       "amount": "$492.49",
+      "status": "filled"
+    },
+    {
+      "time": "2026-12-08 05:30",
+      "account": "Локальный",
+      "action": "SELL",
+      "asset": "TSLA",
+      "amount": "$431.72",
+      "status": "filled"
+    },
+    {
+      "time": "2026-12-08 05:30",
+      "account": "Локальный",
+      "action": "BUY",
+      "asset": "META",
+      "amount": "$500.0",
       "status": "filled"
     },
     {
@@ -990,5 +985,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 124082.12
+  "total_value": 123940.32
 }
