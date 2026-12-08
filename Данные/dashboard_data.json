@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 15:29 (Бишкек)",
+  "generated": "2026-12-09 03:41 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,28 +56,28 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100456.08,
+      "total": 100461.78,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 1.445158045,
-          "usd": 503.85
+          "usd": 510.21
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2941.81
+          "usd": 2932.14
         },
         {
           "asset": "AMZN",
           "amount": 1.984512554,
-          "usd": 508.99
+          "usd": 513.53
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2937.43
+          "usd": 2931.64
         },
         {
           "asset": "IEF",
@@ -87,17 +87,22 @@
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2899.42
+          "usd": 2899.98
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2765.22
+          "usd": 2763.05
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2887.87
+          "usd": 2883.92
+        },
+        {
+          "asset": "TSLA",
+          "amount": 4.17087006,
+          "usd": 1515.78
         }
       ],
       "status": "ok"
@@ -159,28 +164,28 @@
   ],
   "transactions": [
     {
-      "time": "2026-12-08 09:29",
+      "time": "2026-12-08 14:23",
       "account": "Alpaca",
       "action": "BUY",
       "asset": "TSLA",
       "amount": "$500",
-      "status": "accepted"
+      "status": "filled"
     },
     {
-      "time": "2026-12-08 03:14",
+      "time": "2026-12-08 14:23",
       "account": "Alpaca",
       "action": "BUY",
       "asset": "TSLA",
       "amount": "$500",
-      "status": "accepted"
+      "status": "filled"
     },
     {
-      "time": "2026-12-07 23:30",
+      "time": "2026-12-08 14:23",
       "account": "Alpaca",
       "action": "BUY",
       "asset": "TSLA",
       "amount": "$500",
-      "status": "accepted"
+      "status": "filled"
     },
     {
       "time": "2026-12-07 09:00",
@@ -737,8 +742,8 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 62,
-    "pending": 3,
+    "filled": 65,
+    "pending": 0,
     "failed": 0
   },
   "battle": {
@@ -985,5 +990,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 123960.74
+  "total_value": 123966.44
 }
