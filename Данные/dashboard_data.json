@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 09:14 (Бишкек)",
+  "generated": "2026-12-08 15:29 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,33 +56,33 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100457.15,
+      "total": 100456.08,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 1.445158045,
-          "usd": 503.52
+          "usd": 503.85
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2935.52
+          "usd": 2941.81
         },
         {
           "asset": "AMZN",
           "amount": 1.984512554,
-          "usd": 507.18
+          "usd": 508.99
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2935.37
+          "usd": 2937.43
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2931.7
+          "usd": 2921.86
         },
         {
           "asset": "LQD",
@@ -92,12 +92,12 @@
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2756.88
+          "usd": 2765.22
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2897.92
+          "usd": 2887.87
         }
       ],
       "status": "ok"
@@ -158,6 +158,14 @@
     }
   ],
   "transactions": [
+    {
+      "time": "2026-12-08 09:29",
+      "account": "Alpaca",
+      "action": "BUY",
+      "asset": "TSLA",
+      "amount": "$500",
+      "status": "accepted"
+    },
     {
       "time": "2026-12-08 03:14",
       "account": "Alpaca",
@@ -388,14 +396,6 @@
       "action": "BUY",
       "asset": "AMZN",
       "amount": "$500",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-03 15:44",
-      "account": "Alpaca",
-      "action": "SELL",
-      "asset": "AMZN",
-      "amount": "$1.971662696",
       "status": "filled"
     },
     {
@@ -737,8 +737,8 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 63,
-    "pending": 2,
+    "filled": 62,
+    "pending": 3,
     "failed": 0
   },
   "battle": {
@@ -985,5 +985,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 123961.81
+  "total_value": 123960.74
 }
