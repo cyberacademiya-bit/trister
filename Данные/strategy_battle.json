@@ -1,12 +1,12 @@
 {
-  "period": "2024-01-01 → 2026-12-13",
+  "period": "2024-01-01 → 2026-12-14",
   "markets": 16,
   "strategies": [
     {
       "name": "buyhold",
       "title": "📊 Купи и держи",
-      "equity": 17835.89,
-      "ret": 78.36,
+      "equity": 17776.28,
+      "ret": 77.75999999999999,
       "longs": 16,
       "shorts": 0,
       "curve": [
@@ -141,8 +141,8 @@
     {
       "name": "candles",
       "title": "🕯️ Свечи + индикаторы",
-      "equity": 8633.15,
-      "ret": -13.669999999999998,
+      "equity": 8637.51,
+      "ret": -13.62,
       "longs": 1,
       "shorts": 7,
       "curve": [
@@ -175,8 +175,8 @@
     {
       "name": "trend_ls",
       "title": "↕️ Тренд лонг/шорт (фьючерсы)",
-      "equity": 5929.19,
-      "ret": -40.71,
+      "equity": 5955.76,
+      "ret": -40.44,
       "longs": 8,
       "shorts": 8,
       "curve": [
