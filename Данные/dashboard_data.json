@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 12:49 (Бишкек)",
+  "generated": "2026-12-16 19:54 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,48 +56,48 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100754.26,
+      "total": 100550.54,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 1.445158045,
-          "usd": 475.04
+          "usd": 473.8
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2961.62
+          "usd": 2957.32
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2960.59
+          "usd": 2954.4
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 3134.1
+          "usd": 2956.27
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2923.58
+          "usd": 2923.02
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2696.01
+          "usd": 2704.36
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2954.61
+          "usd": 2933.8
         },
         {
           "asset": "TSLA",
           "amount": 4.17087006,
-          "usd": 1548.69
+          "usd": 1547.58
         }
       ],
       "status": "ok"
@@ -980,5 +980,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 124188.88
+  "total_value": 123985.16
 }
