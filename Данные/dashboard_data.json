@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15 17:01 (Бишкек)",
+  "generated": "2026-12-16 08:09 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,53 +56,48 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100601.16,
+      "total": 100514.45,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 1.445158045,
-          "usd": 479.79
+          "usd": 472.55
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2960.08
-        },
-        {
-          "asset": "AMZN",
-          "amount": 1.984512554,
-          "usd": 504.28
+          "usd": 2961.62
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2977.57
+          "usd": 2960.59
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2958.19
+          "usd": 2965.59
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2925.26
+          "usd": 2923.58
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2708.92
+          "usd": 2660.41
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2947.07
+          "usd": 2952.09
         },
         {
           "asset": "TSLA",
           "amount": 4.17087006,
-          "usd": 1550.33
+          "usd": 1517.99
         }
       ],
       "status": "ok"
@@ -164,7 +159,7 @@
       "action": "SELL",
       "asset": "AMZN",
       "amount": "$1.984512554",
-      "status": "new"
+      "status": "filled"
     },
     {
       "time": "2026-12-08 14:23",
@@ -737,8 +732,8 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 64,
-    "pending": 1,
+    "filled": 65,
+    "pending": 0,
     "failed": 0
   },
   "battle": {
@@ -985,5 +980,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 124035.78
+  "total_value": 123949.07
 }
