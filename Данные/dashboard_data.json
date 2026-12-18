@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 06:07 (Бишкек)",
+  "generated": "2026-12-18 12:07 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,28 +56,28 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100558.1,
+      "total": 100535.13,
       "start": 100000,
       "positions": [
         {
           "asset": "AAPL",
           "amount": 1.445158045,
-          "usd": 476.61
+          "usd": 477.28
         },
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2941.35
+          "usd": 2936.13
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2931.5
+          "usd": 2937.85
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2935.68
+          "usd": 2925.72
         },
         {
           "asset": "LQD",
@@ -87,12 +87,12 @@
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2815.78
+          "usd": 2810.63
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2894.63
+          "usd": 2885.0
         }
       ],
       "status": "ok"
@@ -148,6 +148,14 @@
     }
   ],
   "transactions": [
+    {
+      "time": "2026-12-18 06:07",
+      "account": "Alpaca",
+      "action": "SELL",
+      "asset": "AAPL",
+      "amount": "$1.445158045",
+      "status": "accepted"
+    },
     {
       "time": "2026-12-17 09:00",
       "account": "Alpaca",
@@ -378,14 +386,6 @@
       "action": "SELL",
       "asset": "SPY",
       "amount": "$0.651617477",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-04 16:45",
-      "account": "Alpaca",
-      "action": "BUY",
-      "asset": "SPY",
-      "amount": "$500",
       "status": "filled"
     },
     {
@@ -727,8 +727,8 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 65,
-    "pending": 0,
+    "filled": 64,
+    "pending": 1,
     "failed": 0
   },
   "battle": {
@@ -975,5 +975,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 123992.72
+  "total_value": 123969.75
 }
