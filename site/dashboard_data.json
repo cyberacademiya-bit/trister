@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 19:34 (Бишкек)",
+  "generated": "2026-12-19 00:28 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,43 +56,43 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100519.83,
+      "total": 100586.8,
       "start": 100000,
       "positions": [
         {
-          "asset": "AAPL",
-          "amount": 1.445158045,
-          "usd": 475.82
-        },
-        {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2933.68
+          "usd": 2932.56
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2929.99
+          "usd": 2932.47
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2924.11
+          "usd": 2924.27
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2896.05
+          "usd": 2899.34
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2823.53
+          "usd": 2879.16
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2880.34
+          "usd": 2882.49
+        },
+        {
+          "asset": "TSLA",
+          "amount": 1.283625235,
+          "usd": 500.0
         }
       ],
       "status": "ok"
@@ -142,6 +142,16 @@
           "asset": "META",
           "amount": 0.768521,
           "usd": 500.0
+        },
+        {
+          "asset": "MSFT",
+          "amount": 1.115349,
+          "usd": 500.0
+        },
+        {
+          "asset": "TSLA",
+          "amount": 1.283664,
+          "usd": 500.0
         }
       ],
       "status": "ok"
@@ -149,12 +159,20 @@
   ],
   "transactions": [
     {
+      "time": "2026-12-18 18:28",
+      "account": "Alpaca",
+      "action": "BUY",
+      "asset": "TSLA",
+      "amount": "$500",
+      "status": "filled"
+    },
+    {
       "time": "2026-12-18 09:00",
       "account": "Alpaca",
       "action": "SELL",
       "asset": "AAPL",
       "amount": "$1.445158045",
-      "status": "new"
+      "status": "filled"
     },
     {
       "time": "2026-12-17 09:00",
@@ -381,30 +399,6 @@
       "status": "filled"
     },
     {
-      "time": "2026-11-05 14:23",
-      "account": "Alpaca",
-      "action": "SELL",
-      "asset": "SPY",
-      "amount": "$0.651617477",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-19 23:55",
-      "account": "Локальный",
-      "action": "SELL",
-      "asset": "SPY",
-      "amount": "$483.83",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-26 03:30",
-      "account": "Локальный",
-      "action": "SELL",
-      "asset": "AMZN",
-      "amount": "$488.78",
-      "status": "filled"
-    },
-    {
       "time": "2026-11-27 20:37",
       "account": "Локальный",
       "action": "BUY",
@@ -506,6 +500,22 @@
       "action": "SELL",
       "asset": "MSFT",
       "amount": "$429.97",
+      "status": "filled"
+    },
+    {
+      "time": "2026-12-19 00:28",
+      "account": "Локальный",
+      "action": "BUY",
+      "asset": "MSFT",
+      "amount": "$500.0",
+      "status": "filled"
+    },
+    {
+      "time": "2026-12-19 00:28",
+      "account": "Локальный",
+      "action": "BUY",
+      "asset": "TSLA",
+      "amount": "$500.0",
       "status": "filled"
     },
     {
@@ -727,19 +737,19 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 64,
-    "pending": 1,
+    "filled": 65,
+    "pending": 0,
     "failed": 0
   },
   "battle": {
-    "period": "2024-01-01 → 2026-12-17",
+    "period": "2024-01-01 → 2026-12-18",
     "markets": 16,
     "strategies": [
       {
         "name": "buyhold",
         "title": "📊 Купи и держи",
-        "equity": 18169.01,
-        "ret": 81.69,
+        "equity": 18352.05,
+        "ret": 83.52000000000001,
         "longs": 16,
         "shorts": 0,
         "curve": [
@@ -755,7 +765,7 @@
           13819.9,
           14181.0,
           15632.0,
-          17212.4,
+          17212.3,
           18423.6,
           18496.3,
           19366.8,
@@ -772,8 +782,8 @@
       {
         "name": "sma",
         "title": "📈 SMA 20/50",
-        "equity": 15320.44,
-        "ret": 53.2,
+        "equity": 15346.05,
+        "ret": 53.459999999999994,
         "longs": 1,
         "shorts": 0,
         "curve": [
@@ -806,9 +816,9 @@
       {
         "name": "trend",
         "title": "🏆 Тренд MA50/200 (лучший)",
-        "equity": 11060.56,
-        "ret": 10.61,
-        "longs": 3,
+        "equity": 11103.24,
+        "ret": 11.03,
+        "longs": 5,
         "shorts": 0,
         "curve": [
           10000.0,
@@ -840,9 +850,9 @@
       {
         "name": "cot",
         "title": "🧠 Тренд + COT Уильямса",
-        "equity": 11060.56,
-        "ret": 10.61,
-        "longs": 3,
+        "equity": 11103.24,
+        "ret": 11.03,
+        "longs": 5,
         "shorts": 0,
         "curve": [
           10000.0,
@@ -874,10 +884,10 @@
       {
         "name": "candles",
         "title": "🕯️ Свечи + индикаторы",
-        "equity": 8516.36,
-        "ret": -14.84,
-        "longs": 1,
-        "shorts": 5,
+        "equity": 8474.91,
+        "ret": -15.25,
+        "longs": 2,
+        "shorts": 2,
         "curve": [
           9983.3,
           9865.3,
@@ -908,8 +918,8 @@
       {
         "name": "trend_ls",
         "title": "↕️ Тренд лонг/шорт (фьючерсы)",
-        "equity": 5898.86,
-        "ret": -41.010000000000005,
+        "equity": 5935.09,
+        "ret": -40.65,
         "longs": 6,
         "shorts": 10,
         "curve": [
@@ -975,5 +985,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 123954.45
+  "total_value": 124021.42
 }
