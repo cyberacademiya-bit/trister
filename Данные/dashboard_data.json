@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 19:47 (Бишкек)",
+  "generated": "2026-12-19 23:57 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -28,13 +28,30 @@
           "usd": 0.03
         }
       ],
-      "status": "ok"
+      "status": "offline",
+      "error": "Binance блокирует облако. Последний баланс с Мака: 2026-12-19 19:47"
     },
     {
       "name": "Binance Futures",
       "kind": "Фьючерсы (лонг/шорт)",
-      "status": "error",
-      "error": "binance does not have market symbol BTC/USDT"
+      "total": 4423.4,
+      "start": 5000,
+      "positions": [
+        {
+          "asset": "BTC/USDT",
+          "side": "long",
+          "entry": 81140.0,
+          "pnl": 2.752
+        },
+        {
+          "asset": "ETH/USDT",
+          "side": "long",
+          "entry": 2417.81,
+          "pnl": 0.061
+        }
+      ],
+      "status": "offline",
+      "error": "Binance блокирует облако. Последний баланс с Мака: 2026-10-18 01:59"
     },
     {
       "name": "Alpaca",
@@ -725,14 +742,14 @@
     "failed": 0
   },
   "battle": {
-    "period": "2024-01-01 → 2026-12-18",
+    "period": "2024-01-01 → 2026-12-19",
     "markets": 16,
     "strategies": [
       {
         "name": "buyhold",
         "title": "📊 Купи и держи",
-        "equity": 18352.05,
-        "ret": 83.52000000000001,
+        "equity": 18439.6,
+        "ret": 84.39999999999999,
         "longs": 16,
         "shorts": 0,
         "curve": [
@@ -765,7 +782,7 @@
       {
         "name": "sma",
         "title": "📈 SMA 20/50",
-        "equity": 15346.05,
+        "equity": 15345.84,
         "ret": 53.459999999999994,
         "longs": 1,
         "shorts": 0,
@@ -799,8 +816,8 @@
       {
         "name": "trend",
         "title": "🏆 Тренд MA50/200 (лучший)",
-        "equity": 11103.24,
-        "ret": 11.03,
+        "equity": 11096.7,
+        "ret": 10.97,
         "longs": 5,
         "shorts": 0,
         "curve": [
@@ -833,8 +850,8 @@
       {
         "name": "cot",
         "title": "🧠 Тренд + COT Уильямса",
-        "equity": 11103.24,
-        "ret": 11.03,
+        "equity": 11096.7,
+        "ret": 10.97,
         "longs": 5,
         "shorts": 0,
         "curve": [
@@ -867,8 +884,8 @@
       {
         "name": "candles",
         "title": "🕯️ Свечи + индикаторы",
-        "equity": 8474.91,
-        "ret": -15.25,
+        "equity": 8460.72,
+        "ret": -15.39,
         "longs": 2,
         "shorts": 2,
         "curve": [
@@ -887,7 +904,7 @@
           8910.8,
           8690.4,
           8732.4,
-          8851.4,
+          8851.5,
           9040.7,
           8827.4,
           8917.3,
@@ -901,8 +918,8 @@
       {
         "name": "trend_ls",
         "title": "↕️ Тренд лонг/шорт (фьючерсы)",
-        "equity": 5935.09,
-        "ret": -40.65,
+        "equity": 5917.34,
+        "ret": -40.83,
         "longs": 6,
         "shorts": 10,
         "curve": [
@@ -968,5 +985,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 119584.31
+  "total_value": 124007.71
 }
