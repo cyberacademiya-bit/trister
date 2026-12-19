@@ -1,6 +1,6 @@
 {
   "Binance Spot": {
-    "total": 9765.84,
+    "total": 9765.79,
     "positions": [
       {
         "asset": "USDC",
@@ -15,15 +15,15 @@
       {
         "asset": "BNB",
         "amount": 0.000173,
-        "usd": 0.12
+        "usd": 0.08
       },
       {
         "asset": "SOL",
         "amount": 0.000425,
-        "usd": 0.04
+        "usd": 0.03
       }
     ],
-    "time": "2026-11-06 13:35"
+    "time": "2026-12-19 19:47"
   },
   "Binance Futures": {
     "total": 4423.4,
