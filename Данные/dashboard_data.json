@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 12:54 (Бишкек)",
+  "generated": "2026-12-23 20:36 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,53 +56,53 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100521.77,
+      "total": 100537.12,
       "start": 100000,
       "positions": [
         {
           "asset": "AGG",
           "amount": 30.699856733,
-          "usd": 2926.62
+          "usd": 2927.23
         },
         {
           "asset": "AMZN",
-          "amount": 1.839239863,
-          "usd": 500.42
+          "amount": 1.839957312,
+          "usd": 499.77
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2929.57
+          "usd": 2926.88
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2918.8
+          "usd": 2918.0
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2891.27
+          "usd": 2892.96
         },
         {
           "asset": "META",
           "amount": 0.684038865,
-          "usd": 497.78
+          "usd": 499.35
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2835.67
+          "usd": 2849.64
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2867.42
+          "usd": 2870.47
         },
         {
           "asset": "TSLA",
           "amount": 1.267042056,
-          "usd": 491.76
+          "usd": 490.8
         }
       ],
       "status": "ok"
@@ -169,12 +169,20 @@
   ],
   "transactions": [
     {
-      "time": "2026-12-23 06:54",
+      "time": "2026-12-23 14:36",
+      "account": "Alpaca",
+      "action": "BUY",
+      "asset": "AMZN",
+      "amount": "$500",
+      "status": "filled"
+    },
+    {
+      "time": "2026-12-23 09:00",
       "account": "Alpaca",
       "action": "SELL",
       "asset": "AMZN",
       "amount": "$1.839239863",
-      "status": "accepted"
+      "status": "filled"
     },
     {
       "time": "2026-12-22 20:08",
@@ -398,14 +406,6 @@
       "action": "BUY",
       "asset": "AMZN",
       "amount": "$500",
-      "status": "filled"
-    },
-    {
-      "time": "2026-11-17 10:00",
-      "account": "Alpaca",
-      "action": "SELL",
-      "asset": "AMZN",
-      "amount": "$1.934331984",
       "status": "filled"
     },
     {
@@ -747,8 +747,8 @@
   ],
   "usage": {
     "total": 65,
-    "filled": 64,
-    "pending": 1,
+    "filled": 65,
+    "pending": 0,
     "failed": 0
   },
   "battle": {
@@ -995,5 +995,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 123928.9
+  "total_value": 123944.25
 }
