@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 07:54 (Бишкек)",
+  "generated": "2026-12-28 15:13 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -56,7 +56,7 @@
     {
       "name": "Alpaca",
       "kind": "Акции США",
-      "total": 100570.42,
+      "total": 100545.32,
       "start": 100000,
       "positions": [
         {
@@ -67,42 +67,42 @@
         {
           "asset": "AMZN",
           "amount": 1.839957312,
-          "usd": 501.96
+          "usd": 499.29
         },
         {
           "asset": "BND",
           "amount": 41.378154737,
-          "usd": 2928.53
+          "usd": 2927.92
         },
         {
           "asset": "IEF",
           "amount": 32.157787544,
-          "usd": 2917.03
+          "usd": 2921.86
         },
         {
           "asset": "LQD",
           "amount": 28.092424384,
-          "usd": 2899.14
+          "usd": 2894.92
         },
         {
           "asset": "META",
           "amount": 0.684038865,
-          "usd": 499.99
+          "usd": 497.59
         },
         {
           "asset": "QQQ",
           "amount": 4.259171446,
-          "usd": 2874.51
+          "usd": 2868.34
         },
         {
           "asset": "TLT",
           "amount": 35.878632069,
-          "usd": 2866.34
+          "usd": 2856.99
         },
         {
           "asset": "TSLA",
           "amount": 1.267042056,
-          "usd": 492.26
+          "usd": 487.76
         }
       ],
       "status": "ok"
@@ -174,19 +174,19 @@
   ],
   "transactions": [
     {
+      "time": "2026-12-28 09:00",
+      "account": "Alpaca",
+      "action": "SELL",
+      "asset": "AMZN",
+      "amount": "$1.839957312",
+      "status": "new"
+    },
+    {
       "time": "2026-12-27 21:48",
       "account": "Alpaca",
       "action": "SELL",
       "asset": "META",
       "amount": "$0.684038865",
-      "status": "accepted"
-    },
-    {
-      "time": "2026-12-26 18:30",
-      "account": "Alpaca",
-      "action": "SELL",
-      "asset": "AMZN",
-      "amount": "$1.839957312",
       "status": "accepted"
     },
     {
@@ -1000,5 +1000,5 @@
       "19:57:06 ETH 🔴 ШОРТ @ 1856.46"
     ]
   },
-  "total_value": 123974.7
+  "total_value": 123949.6
 }
