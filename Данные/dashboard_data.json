@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 23:49 (Бишкек)",
+  "generated": "2027-01-03 01:10 (Бишкек)",
   "accounts": [
     {
       "name": "Binance Spot",
@@ -747,14 +747,14 @@
     "failed": 0
   },
   "battle": {
-    "period": "2024-01-01 → 2027-01-01",
+    "period": "2024-01-01 → 2027-01-02",
     "markets": 16,
     "strategies": [
       {
         "name": "buyhold",
         "title": "📊 Купи и держи",
-        "equity": 18660.4,
-        "ret": 86.6,
+        "equity": 18549.08,
+        "ret": 85.49,
         "longs": 16,
         "shorts": 0,
         "curve": [
@@ -889,9 +889,9 @@
       {
         "name": "candles",
         "title": "🕯️ Свечи + индикаторы",
-        "equity": 8383.74,
-        "ret": -16.16,
-        "longs": 6,
+        "equity": 8366.14,
+        "ret": -16.34,
+        "longs": 5,
         "shorts": 1,
         "curve": [
           9983.3,
@@ -923,8 +923,8 @@
       {
         "name": "trend_ls",
         "title": "↕️ Тренд лонг/шорт (фьючерсы)",
-        "equity": 5848.38,
-        "ret": -41.52,
+        "equity": 5883.33,
+        "ret": -41.17,
         "longs": 5,
         "shorts": 11,
         "curve": [
